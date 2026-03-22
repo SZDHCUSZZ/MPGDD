@@ -25,6 +25,7 @@ supporting closed-set detection, open-vocabulary evaluation, and industrial pre-
 </p>
 
 ---
+**The code and dataset are currently being updated**
 
 ## Overview
 
@@ -67,17 +68,7 @@ MPGDD achieves **68.94% mAP@0.5** in the closed-set setting and **34.08% AP50** 
 
 > **Figure placeholder**: Replace `./images/main_results.png` with your quantitative comparison figure or result table snapshot.
 
----
 
-## Visualization Results
-
-<div align="center">
-  <img src="./images/visualization.png" width="900">
-</div>
-
-> **Figure placeholder**: Replace `./images/visualization.png` with qualitative visualization results.
-
----
 
 ## Dataset
 
@@ -128,81 +119,10 @@ python train.py --config configs/mpgdd_closed.yaml
 python train.py --config configs/mpgdd_ovd.yaml
 ```
 
-### Evaluation
 
-```bash
-# Closed-set evaluation
-python test.py --config configs/mpgdd_closed.yaml --eval bbox
-```
 
-```bash
-# Open-vocabulary evaluation
-python test.py --config configs/mpgdd_ovd.yaml --eval ovd
-```
 
-> **Command placeholder**: Replace the commands above with your actual training/testing scripts.
 
----
 
-## Checkpoints
 
-You can place released checkpoints here:
-
-- `./checkpoints/mpgdd_closed.pth`
-- `./checkpoints/mpgdd_ovd.pth`
-
-> **Path placeholder**: Replace with your actual checkpoint links or download paths.
-
----
-
-## Project Structure
-
-```text
-MPGDD/
-├── configs/
-├── datasets/
-├── models/
-├── scripts/
-├── tools/
-├── images/
-├── checkpoints/
-├── train.py
-├── test.py
-└── README.md
-```
-
-> **Path placeholder**: Adjust this tree according to your actual repository.
-
----
-
-## Citation
-
-If you find this project useful, please consider citing:
-
-```bibtex
-@article{yourpaper2026lid,
-  title   = {LID: A Large-Scale Benchmark for Multimodal Prompt Guidance in Industrial Defect Detection},
-  author  = {Author1 and Author2 and Author3 and Author4},
-  journal = {Information Fusion},
-  year    = {2026}
-}
-```
-
-> **Citation placeholder**: Replace with your final BibTeX entry after publication or arXiv release.
-
----
-
-## Acknowledgement
-
-This project benefits from prior work on multimodal learning, industrial defect detection, and vision foundation models. Please add the repositories, datasets, and third-party libraries you actually use in your final release.
-
----
-
-## Contact
-
-For questions or collaboration, please contact:
-
-- **Name**: Your Name
-- **Email**: your_email@domain.com
-- **Affiliation**: Your Institution
 
